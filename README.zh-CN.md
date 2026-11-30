@@ -165,6 +165,7 @@
 - [moonfruit/homebrew-tap](https://github.com/moonfruit/homebrew-tap/blob/main/Formula/rea-agents.rb) - 一位个人的 Homebrew tap，不是 homebrew-core 官方收录。
 - [czcdr/dsh-plugin-rea](https://github.com/czcdr/dsh-plugin-rea) - 第三方适配插件，把 morluto/rea 的 MCP 服务接入 DeepSeek Harness，提供 `mcp__rea__*` 工具。2.x 会自动安装 REA CLI、JDK 和 Ghidra。
 - [ShadowSwaps/REA-Reconstruction-Companion](https://github.com/ShadowSwaps/REA-Reconstruction-Companion) - Agent Skill，把 REA 的发现整理成复原所需的规格、架构、计划和验证步骤。
+- [ReverseForge](https://github.com/johnathanwbranson-commits/ReverseForge) - MIT 许可证的 Windows 桌面前端，整合部分 REA 与 Ghidra 工作流，为编程 Agent 生成结构化开发交接报告。[示例报告](https://github.com/johnathanwbranson-commits/ReverseForge/blob/main/examples/7zip-handoff-example.md)。
 - [aicodeking/leanrea](https://github.com/aicodeking/leanrea) - `AI 逆向` 一个 8 KB 的 Skill 文件，去掉 REA 的 MCP 层，直接用 shell 驱动同样的工具。附带 36 次运行的对照基准：相比 REA 6.5.0，墙钟时间少 38%、成本低 35%、轮次少 56%、token 少 60%，准确率相同，而占用上下文只有 34.5k token（REA 为 400.7k）。注意事项：每组只有 3 次重复、一个模型、一台机器，两组都没有安装 Ghidra、Hopper 和 JADX。MIT。
 - [nesaon03/XYREVERSE](https://github.com/nesaon03/XYREVERSE) - `AI 逆向` 覆盖 IDA、Ghidra、内核驱动、.NET、IL2CPP、Unreal、Frida、x64dbg 与 REA 的 Agent Skill 包。MIT。
 - [kandada/rea-python](https://github.com/kandada/rea-python) - `AI 逆向` REA 的非官方 Python 移植，作者因为自家 Python 语言的 Agent 产品需要原生集成而写。上游作者未背书。MIT。
